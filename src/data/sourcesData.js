@@ -1,107 +1,100 @@
 export const masterSources = [
   {
     category: "Water & Hydro",
-    institution: "Ministry of Jal Shakti - Jal Jeevan Mission",
-    metric: "140M+ Rural Households Tap Water Access",
-    url: "https://ejalshakti.gov.in/",
-    lastUpdated: "2024"
+    institution: "Ministry of Jal Shakti & PIB",
+    metric: "Namami Gange Mission ₹26,825 Cr Allocation & UN COP15 Flagship Status",
+    url: "https://pib.gov.in/",
+    lastUpdated: "2026"
   },
   {
     category: "Water & Hydro",
-    institution: "Central Water Commission (CWC)",
-    metric: "5,334 Large Dams & Hydroelectric Capacity",
-    url: "http://cwc.gov.in/",
-    lastUpdated: "2024"
+    institution: "Central Ground Water Board & CPCB",
+    metric: "136 STPs Operational (3,780 MLD) & 6,327 Gangetic Dolphins",
+    url: "https://cpcb.nic.in/",
+    lastUpdated: "2026"
   },
   {
     category: "Agriculture",
     institution: "Ministry of Agriculture & Farmers Welfare",
-    metric: "329.7 Million Tonnes Record Food Grain Harvest",
+    metric: "Highest-Ever Foodgrain Production (376.56 Million Tonnes in 2025-26)",
     url: "https://agricoop.gov.in/",
-    lastUpdated: "2023-2024"
+    lastUpdated: "2026"
   },
   {
-    category: "Agriculture",
-    institution: "APEDA & Ministry of Commerce",
-    metric: "$53+ Billion Agricultural Exports",
+    category: "Agriculture & Dairy",
+    institution: "FAO, APEDA & DD News",
+    metric: "World #1 Milk Producer (239.3 MMT) & $12.95B Rice Exports",
     url: "https://apeda.gov.in/",
-    lastUpdated: "2023"
+    lastUpdated: "2026"
   },
   {
-    category: "Forest & Environment",
-    institution: "Forest Survey of India (FSI)",
-    metric: "24.62% Total Forest & Tree Cover",
-    url: "https://fsi.nic.in/",
-    lastUpdated: "2022"
-  },
-  {
-    category: "Wildlife & Tigers",
-    institution: "National Tiger Conservation Authority (NTCA)",
-    metric: "3,682 Wild Tigers (75%+ Global Population)",
-    url: "https://projecttiger.nic.in/",
-    lastUpdated: "2023"
-  },
-  {
-    category: "Renewable Energy",
-    institution: "Central Electricity Authority (CEA) & MNRE",
-    metric: "191.6 GW Non-Fossil Power Capacity (44.3%)",
+    category: "Clean Energy",
+    institution: "Ministry of New & Renewable Energy (MNRE)",
+    metric: "Installed Renewable Capacity (288.58 GW / 297.36 GW by June 2026)",
     url: "https://mnre.gov.in/",
-    lastUpdated: "2024"
+    lastUpdated: "2026"
   },
   {
-    category: "Digital Payments",
-    institution: "National Payments Corporation of India (NPCI)",
-    metric: "13B+ Monthly UPI Transactions (46% Global Share)",
-    url: "https://www.npci.org.in/",
-    lastUpdated: "2024"
+    category: "Clean Energy",
+    institution: "Global Wind Energy Council & MNRE",
+    metric: "Wind Power Capacity 57.44 GW (World #4 Wind Producer)",
+    url: "https://gwec.net/",
+    lastUpdated: "2026"
   },
   {
-    category: "Telecom & Internet",
-    institution: "Telecom Regulatory Authority of India (TRAI)",
-    metric: "930+ Million Broadband & Internet Users",
-    url: "https://www.trai.gov.in/",
-    lastUpdated: "2024"
+    category: "Defense & Aerospace",
+    institution: "Ministry of Defence & DDP",
+    metric: "Record ₹38,424 Cr Defense Exports (80+ Nations) & ₹1.78L Cr Production",
+    url: "https://www.ddpmod.gov.in/",
+    lastUpdated: "2026"
+  },
+  {
+    category: "Women Empowerment",
+    institution: "PLFS & Ministry of Defence",
+    metric: "Female Workforce 40.3% & NDA Female Cadets Grad (May 2025)",
+    url: "https://pib.gov.in/",
+    lastUpdated: "2026"
+  },
+  {
+    category: "Civic & Wellness",
+    institution: "Ministry of Ayush & Guinness World Records",
+    metric: "12th International Day of Yoga (26 Crore Participants & 400k+ Record)",
+    url: "https://ayush.gov.in/",
+    lastUpdated: "2026"
   },
   {
     category: "Space Exploration",
     institution: "Indian Space Research Organisation (ISRO)",
-    metric: "Chandrayaan-3 Moon South Pole Landing & Aditya-L1 Solar Probe",
+    metric: "Chandrayaan-3 Moon South Pole Historic Landing & Gaganyaan Era",
     url: "https://www.isro.gov.in/",
-    lastUpdated: "2023-2024"
+    lastUpdated: "2026"
   },
   {
-    category: "Economy & GDP",
-    institution: "Reserve Bank of India (RBI) & MoSPI",
-    metric: "$3.75 Trillion Nominal GDP (5th Largest Economy)",
+    category: "Economy & Wealth",
+    institution: "Reserve Bank of India (RBI) & IMF WEO",
+    metric: "$700B+ Forex Reserves (June 2026) & $4.15 Trillion Nominal GDP",
     url: "https://www.rbi.org.in/",
-    lastUpdated: "2024"
+    lastUpdated: "2026"
+  },
+  {
+    category: "Creative Economy",
+    institution: "British Council & IIT Kharagpur Study",
+    metric: "Durga Puja Economy ₹65,000 Cr (~$5.6B) & UNESCO Heritage",
+    url: "https://www.britishcouncil.in/",
+    lastUpdated: "2025"
+  },
+  {
+    category: "Education & Literacy",
+    institution: "Economic Survey 2025-26 & AISHE",
+    metric: "1,168 Universities, 81.3% Literacy & 4.6 Cr ABC Credit Accounts",
+    url: "https://www.indiabudget.gov.in/",
+    lastUpdated: "2026"
   },
   {
     category: "Startups & Tech",
-    institution: "DPIIT & Startup India",
-    metric: "125,000+ Recognized Startups & 110+ Unicorns",
+    institution: "DPIIT & Tracxn",
+    metric: "200,000+ Recognized Startups & 132 Unicorns ($354B+ Value)",
     url: "https://www.startupindia.gov.in/",
-    lastUpdated: "2024"
-  },
-  {
-    category: "Culture & Heritage",
-    institution: "UNESCO World Heritage Centre",
-    metric: "42 Recognized World Heritage Sites in India",
-    url: "https://whc.unesco.org/en/statesparties/in",
-    lastUpdated: "2023"
-  },
-  {
-    category: "Infrastructure",
-    institution: "Ministry of Road Transport & Highways (MoRTH)",
-    metric: "146,145 km National Highways Length",
-    url: "https://morth.nic.in/",
-    lastUpdated: "2024"
-  },
-  {
-    category: "Healthcare",
-    institution: "National Health Authority (NHA)",
-    metric: "Ayushman Bharat 500M Citizens Health Coverage",
-    url: "https://nha.gov.in/",
-    lastUpdated: "2024"
+    lastUpdated: "2026"
   }
 ];
